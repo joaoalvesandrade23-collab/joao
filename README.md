@@ -1,115 +1,94 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>curioidades da introdução a programação</title>
-    <style> 
-        header{ 
-            background-color: rgb(44, 42, 165);
-            color: antiquewhite;
+    <title>Minhas curiosidades sobre introdução a programação</title>
+    <style>
+        header {
+            background-color: dodgerblue;
+            color: darkgray;
             text-align: center;
             max-width: 800px;
             margin: 0 auto;
             padding: 16px;
-            border: 5px solid red; 
         }
+
         main {
-            background-color: blue;
-            color: antiquewhite;
+            background-color: darkblue;
+            color: lightblue;
             max-width: 800px;
             margin: 0 auto;
-            padding: 16px;  
-            display: flex;   
+            padding: 16px;
         }
+        article{
+            display: flex;
+        }
+
         img {
-            width: 600px;
-            height: 600px;
+            width: 80px;
+            height: 80px;
         }
+
         .artigo-autor {
             font-weight: bold;
         }
     </style>
 </head>
+
 <body>
     <header>
-  <h1>minha pagina</h1>  
-  <p>vou compartilhar curiosiades sobre introdução a computação </p>
-   </header>
+        <h1> minha pagina</h1>
+        <p>Vou compartilhar conhecimentos sobre introdução a programação</p>
+    </header>
+    <main>
+        <article>
+            <img src="https://media.tribunadointerior.com.br/2024/09/0ffba13b-estudantes_transito_peabiru-2.jpg&quot;
+                alt="img turma">
+            <div>
+                <h2>Meu primeiro post</h2>
+                <p class="artigo-autor">Por: joao pedro</p>
+                <p>Boas-vindas ao meu novo blog! Aqui vou compartilhar dicas de programação e curiosidades da área de
+                    tecnologia.</p>
+                <button>❤️ <span>0</span></button>
+                <button>👍 <span>0</span></button>
+            </div>
+        </article>
+        <article>
+            <img src="https://www.devmedia.com.br/introducao-a-programacao-estruturada/24951"
+                alt="Logotipo conceitual de tecnologia e educação: um livro aberto de onde emerge um cérebro digital brilhante, cercado por ícones de Wi-Fi, circuitos e lâmpada de ideia. Cores em tons de azul e branco.">
+            <div>
+                <h2>Meu segundo post</h2>
+                <p class="artigo-autor"> por: joao pedro</p>
+                <p>Boas-vindas ao meu novo blog! Aqui vou compartilhar dicas de programação e curiosidades da área de
+                    tecnologia.</p>
+                <button>❤️ <span>0</span></button>
+                <button>👍 <span>0</span></button>
+            </div>
+        </article>
     </main>
-    <article>
-
-        <img src="imagem.blog.png" alt=""Curiosidades sobre Introdução à Programação" em letras grandes, brancas e com uma fonte moderna sem serifa. Ao redor do título, há pequenos ícones flutuantes que remetem ao universo do desenvolvimento de software: um par de chaves e barras de código { }, uma tela de computador minimalista exibindo uma linha de código fictícia, e o desenho estilizado de um cérebro iluminado conectado por circuitos. A composição visual é limpa, organizada e utiliza tons contrastantes de azul, branco e detalhes em amarelo para facilitar a leitura.">
-    <div>
-    
-        <h2>primeiro topico</h2>
-    <p class="artigo-autor">joão pedro alves </p>
-    <p>boas vindas a minhas curioidades de introdução a programação</p>
-    <button>❤ <span>0</span></button>
-    <button>👍 <span>0</span></button>
-    </div>
-    </article>
- 
-<main>
 </body>
 <script>
     const botoes = document.querySelectorAll("button");
-    
-    botoes.forEach( function(botao){
-        botao.addEventListener("click" , botaoClicado);
-        function botaoClicado(){
-        console.log("fui clicado");
-        let texto = botao.querySelector("span");
-        texto.textContent++;
+
+    botoes.forEach(function (botao) {
+        let curtiu = false;
+        botao.addEventListener("click", botaoClicado);
+        function botaoClicado() {
+            console.log("fui clicado");
+            let texto = botao.querySelector("span");
+            if (curtiu === false){
+                texto.textContent++;
+                curtiu = true;
+            } else{
+                texto.textContent--;
+                curtiu = false;
+            }
         }
     })
 
+
 </script>
-</html>
-<!DOCTYPE html>
-<html lang="pt-br">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>curioidades da introdução a programação</title>
-    <style> 
-        header{ 
-            background-color: rgb(44, 42, 165);
-            color: antiquewhite;
-            text-align: center;
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 16px;
-            border: 5px solid red; 
-        }
-        main {
-            background-color: blue;
-            color: antiquewhite;
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 16px;     
-        }
-        img {
-            width: 600px;
-            height: 600px;
-        }
-    </style>
-</head>
-<body>
-    <header>
-  <h1>minha pagina</h1>  
-  <p>vou compartilhar curiosiades sobre introdução a computação </p>
-   </header>
-    </main>
-    <div> 
-    <img src="imagemblog.png" alt=""Curiosidades sobre Introdução à Programação" em letras grandes, brancas e com uma fonte moderna sem serifa. Ao redor do título, há pequenos ícones flutuantes que remetem ao universo do desenvolvimento de software: um par de chaves e barras de código { }, uma tela de computador minimalista exibindo uma linha de código fictícia, e o desenho estilizado de um cérebro iluminado conectado por circuitos. A composição visual é limpa, organizada e utiliza tons contrastantes de azul, branco e detalhes em amarelo para facilitar a leitura.">
-     <div>
-    <h2>primeiro topico</h2>
-<p>por: joão pedro alves </p>
-<p>boas vindas a minhas curioidades de introdução a programação</p>
-  <button>❤ <span>0</span></button>
-<button>👍 <span>0</span></button>
-</div>
-<main>
-</body>
+
 </html>
